@@ -1,0 +1,1 @@
+enterract is released under the [Apache-2.0 license](https://github.com/JoxNeis/enterract/blob/main/LICENSE). Found a mistake in these docs? [Open an issue](https://github.com/JoxNeis/enterract/issues).
